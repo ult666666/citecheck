@@ -35,14 +35,14 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "anthropic>=2.3.0",
+    "anthropic>=2.14.0",
 ]
 
 [project.optional-dependencies]
 # The JSON endpoint and HTML page. The CLI and library work without them.
 api = [
-    "fastapi>=0.162.0",
-    "uvicorn>=0.54.0",
+    "fastapi>=0.165.0",
+    "uvicorn>=0.55.0",
 ]
 
 [project.scripts]
@@ -64,15 +64,15 @@ build-backend = "uv_build"
 # development environment that can run the API tests. httpx2 (the anthropic
 # SDK's own HTTP library) is imported by tests that build SDK error objects.
 dev = [
-    "fastapi>=0.162.0",
-    "httpx>=0.28.1",
-    "httpx2>=2.16.0",
-    "hypothesis>=6.170.13",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "httpx2>=2.16.2",
+    "hypothesis>=6.170.23",
     "mypy>=2.4.1",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.17.3",
-    "uvicorn>=0.54.0",
+    "ruff>=0.17.6",
+    "uvicorn>=0.55.0",
 ]
 
 [tool.ruff]
